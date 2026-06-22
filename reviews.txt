@@ -1,0 +1,71 @@
+TUTORIAL EN VIDEO VUE 3 PROFESSIONAL
+
+    - Episodio 1:
+        - Fundamentos:
+    - Episodio 2:
+        - Componentes:
+    - Episodio 3:
+        - directivas:
+    - Episodio 4:
+        - Formularios
+    - Episodio 5:
+        - Comunicacion vertical entre componentes y ciclo de vida:
+    - Episodio 6:
+        - Datos computados:
+    - Episodio 7:
+        - Directivas personalizadas:
+    - Episodio 8:
+        - Servicios: ...
+    - Episodio 9:
+        - Estilos:
+    - Episodio 10:
+        - Rutas:
+    - Episodio 11:
+       - Enrutado con servicios: 25 min
+
+// -----------------------------
+
+TUTORIAL VUE PAGINA OFICIAL
+
+    Getting Started:
+        - Introduction (ok)
+        - Quick Start  (ok) 
+    Essentials:
+        - Creating an application  (ok)
+        - Template Syntax          (ok)
+        - Reactivity Fundamentals  (ok)
+        - Computed Properties      (ok)
+        - Class and Style Bindings (ok)
+        - Conditional Rendering    (ok)
+        - List Rendering           (ok)
+        - Event Handling ...
+        - Form Input Bindings
+        - Watchers
+        - Template Ref
+        - Conponents Basics 
+        - Lifecycle Hooks          (ok)
+
+
+// -----------------------------
+
+TUTORIAL W3SCHOOL CSS
+
+    - CSS Margins ...
+    - CSS Margin collapse
+    - CSS Padding
+    - CSS Height and Width 
+    - CSS Box Model 
+    - CSS Outline
+    - CSS Text
+      - text-transformation
+    - CSS Fonts
+    - CSS Icons 
+    - Links
+    - Lists
+    - Tables
+    - Display
+
+// -----------------------------
+
+
+
